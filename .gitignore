@@ -1,0 +1,17 @@
+# Virtual environment (recreate with requirements.txt)
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# MediaPipe models, downloaded automatically on first run
+models/
+
+# Output: webcam recordings (personal video) and preview images
+recordings/
+preview_out/
+
+# Local settings / secrets
+.env
+.claude/settings.local.json
